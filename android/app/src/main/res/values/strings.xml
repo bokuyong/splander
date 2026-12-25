@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">스플랜더</string>
-    <string name="title_activity_main">스플랜더</string>
-    <string name="package_name">io.github.bokuyong.splander</string>
-    <string name="custom_url_scheme">io.github.bokuyong.splander</string>
+    <string name="app_name">젬 길드</string>
+    <string name="title_activity_main">젬 길드</string>
+    <string name="package_name">io.github.bokuyong.gemguild</string>
+    <string name="custom_url_scheme">io.github.bokuyong.gemguild</string>
 </resources>

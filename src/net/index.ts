@@ -1,4 +1,4 @@
-// Online multiplayer for 스플랜더. No server: the host's browser is the
+// Online multiplayer for 젬 길드. No server: the host's browser is the
 // authority, guests connect to it over WebRTC (PeerJS, public broker).
 //
 // =============================================================================

@@ -1,0 +1,12 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #120f20; color: #e9e4f2; font: 16px/1.75 system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 720px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 48px); }
+h1 { font-size: 26px; line-height: 1.35; margin: 20px 0 4px; color: #f3dc9a; }
+h2 { font-size: 18px; margin: 32px 0 8px; color: #f3dc9a; }
+a { color: #f0cf74; }
+.back { display: inline-block; padding: 10px 0; text-decoration: none; }
+.meta { color: #a79fbb; font-size: 14px; margin: 0; }
+ul { padding-left: 20px; margin: 8px 0; }
+li { margin: 6px 0; }
+hr { border: 0; border-top: 1px solid #3a3350; margin: 48px 0 24px; }

@@ -186,7 +186,7 @@ describe('guests', () => {
 
 describe('theme', () => {
   it('covers every token color, tier and action', () => {
-    expect(THEME.title).toBe('스플랜더')
+    expect(THEME.title).toBe('젬 길드')
     for (const color of TOKEN_COLORS) {
       const t = THEME.tokens[color]
       expect(t.name.length).toBeGreaterThan(0)

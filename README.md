@@ -1,4 +1,4 @@
-# 스플랜더 (Splander)
+# 젬 길드 (Gem Guild)
 
 르네상스 보석 상인이 되어 명성을 쌓는 카드 게임이에요. 두 사람이 각자 폰으로 함께 즐기려고 만든
 비공개 · 비상업 모바일 웹 게임(PWA)입니다. 보석을 모아 개발 카드를 사들이고, 귀족의 방문을 받아
@@ -60,7 +60,7 @@ PC 한 대에서 온라인을 시험할 때는 탭 두 개를 서로 다른 주�
 2. 이 폴더를 그 저장소에 올립니다.
    ```bash
    git add -A
-   git commit -m "스플랜더"
+   git commit -m "젬 길드"
    git branch -M main
    git remote add origin https://github.com/<아이디>/<저장소>.git
    git push -u origin main

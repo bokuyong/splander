@@ -137,6 +137,12 @@ export function HomeScreen({ saved, onResume, onSolo, onLocal, onOnline, onHowTo
         <button type="button" className="btn btn-ghost btn-block" onClick={onHowTo}>
           <BookIcon /> 놀이 방법
         </button>
+        {/* bundled pages (public/*.html): they open offline and inside the native app too */}
+        <p className="home-legal">
+          <a href="./support.html">도움말·문의</a>
+          <span aria-hidden="true">·</span>
+          <a href="./privacy.html">개인정보처리방침</a>
+        </p>
       </nav>
     </div>
   )

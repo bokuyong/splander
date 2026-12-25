@@ -1,0 +1,48 @@
+# Checks on a Mac runner that the iOS app compiles and starts. It is not signed
+# and not uploaded anywhere: the App Store build is archived from Xcode.
+name: iOS build check
+
+on:
+  push:
+    branches: [store-release]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build && npx cap sync ios
+      - run: xcodebuild -version
+      - name: Release build for a device (unsigned)
+        run: >
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release
+          -sdk iphoneos -destination 'generic/platform=iOS'
+          -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO build
+      - name: Run in the simulator
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build-ios CODE_SIGNING_ALLOWED=NO build
+          UDID=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | test("iPhone.*Pro Max"))][0].udid')
+          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" build-ios/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch "$UDID" io.github.bokuyong.gemguild
+          sleep 20
+          mkdir -p shots && xcrun simctl io "$UDID" screenshot shots/ios-home.png
+          xcrun simctl spawn "$UDID" launchctl list | grep gemguild
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-check
+          path: shots
+          if-no-files-found: ignore

@@ -1,6 +1,6 @@
-# 스플랜더 (Splander)
+# 젬 길드 (Gem Guild)
 
-Named 스플랜더 (Splander). A private, non-commercial mobile web game (PWA) for two people to play together.
+Named 젬 길드 (Gem Guild). A private, non-commercial mobile web game (PWA) for two people to play together.
 Its rules are identical to the well-known gem-trading board game, and its look
 follows that game's spirit (Renaissance gem merchants: gems, development cards,
 nobles, prestige), but every text, name and drawing is original. Never write the

@@ -7,8 +7,8 @@ const NIGHT = '#120F20'
 // GitHub Pages serves. `npm run cap:sync` builds and copies dist/ into both
 // native projects; see docs/release-android.md and docs/release-ios.md.
 const config: CapacitorConfig = {
-  appId: 'io.github.bokuyong.splander',
-  appName: '스플랜더',
+  appId: 'io.github.bokuyong.gemguild',
+  appName: '젬 길드',
   webDir: 'dist',
   // shown behind the web view while it loads and in the gaps around it
   backgroundColor: NIGHT,

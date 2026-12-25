@@ -1,4 +1,4 @@
-package io.github.bokuyong.splander;
+package io.github.bokuyong.gemguild;
 
 import com.getcapacitor.BridgeActivity;
 

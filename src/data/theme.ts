@@ -64,8 +64,8 @@ export interface Theme {
 }
 
 export const THEME: Theme = {
-  title: '스플랜더',
-  titleEn: 'Splander',
+  title: '젬 길드',
+  titleEn: 'Gem Guild',
   tagline: '보석을 모아, 둘이서 쌓는 명성',
   author: '이한솔',
   tokens: {

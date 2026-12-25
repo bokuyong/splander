@@ -20,8 +20,8 @@ export default defineConfig({
       // the workbox glob below already picks the icons up
       includeManifestIcons: false,
       manifest: {
-        name: '스플랜더',
-        short_name: '스플랜더',
+        name: '젬 길드',
+        short_name: '젬 길드',
         description: '보석을 모아, 둘이서 쌓는 명성',
         lang: 'ko',
         dir: 'ltr',

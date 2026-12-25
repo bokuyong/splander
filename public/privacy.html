@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>개인정보처리방침 · 젬 길드</title>
+    <link rel="stylesheet" href="./legal.css" />
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./index.html">← 게임으로 돌아가기</a>
+      <h1>젬 길드 개인정보처리방침</h1>
+      <p class="meta">시행일 2026년 12월 25일 · <a href="#en">English</a></p>
+
+      <p>
+        젬 길드(이하 “게임”)는 이한솔(이하 “개발자”)이 만든 무료 보드게임입니다. 회원 가입, 광고, 결제가 없으며
+        개발자가 운영하는 서버도 없습니다. 개발자는 앱 이용자의 개인정보를 수집하거나 보관하지 않습니다.
+      </p>
+
+      <h2>1. 기기 안에만 저장되는 정보</h2>
+      <ul>
+        <li>직접 입력한 게임 속 이름, AI 난이도와 소리 설정</li>
+        <li>진행 중인 게임과 온라인 방 정보(방 코드, 다시 들어가기 위한 임의의 값)</li>
+      </ul>
+      <p>이 정보는 개발자에게 전송되지 않습니다. 앱을 삭제하거나 앱(웹은 브라우저)의 저장 데이터를 지우면 사라집니다.</p>
+
+      <h2>2. 온라인 대전을 할 때 전달되는 정보</h2>
+      <p>온라인 대전은 참가자의 기기끼리 직접 연결하는 방식(WebRTC)이며, 온라인 메뉴를 사용할 때만 아래 정보가 전달됩니다.</p>
+      <ul>
+        <li><strong>같은 방의 참가자에게:</strong> 게임 속 이름, 둔 수, 이모티콘. 기기끼리 직접 연결되므로 상대 기기에 내 IP 주소가 전달될 수 있습니다.</li>
+        <li><strong>PeerJS 연결 서버(peerjs.com):</strong> 서로를 찾기 위한 방 코드와 IP 주소. 직접 연결이 안 되는 네트워크에서는 암호화된 게임 데이터가 PeerJS 중계 서버를 거칩니다.</li>
+        <li><strong>Google STUN 서버:</strong> 연결 경로를 찾기 위한 IP 주소</li>
+      </ul>
+      <p>
+        이 서버들은 국외에 있을 수 있고 각 운영자의 정책에 따라 운영됩니다. 개발자는 이 정보를 받거나 저장하지 않습니다.
+        온라인 대전을 쓰지 않으면 위 정보는 전달되지 않습니다. 이름 칸에는 실명 대신 별명을 쓰는 것을 권합니다.
+      </p>
+
+      <h2>3. 방문 통계(웹 버전만)</h2>
+      <p>
+        웹 브라우저로 접속하는 버전은 방문자 수와 게임 시작·종료 횟수를 세기 위해 GoatCounter와 Cloudflare Web Analytics를 사용합니다.
+        쿠키를 사용하지 않으며, 접속 시각, 국가, 브라우저·기기 종류, 화면 크기, 유입 경로 같은 통계 정보가 처리됩니다.
+        Android·iOS 앱에는 통계 기능이 들어 있지 않습니다.
+      </p>
+
+      <h2>4. 권한</h2>
+      <p>앱은 온라인 대전을 위한 인터넷 연결과 차례 알림을 위한 진동만 사용합니다. iPhone에서는 같은 와이파이에 있는 상대와 연결할 때 로컬 네트워크 접근을 물을 수 있으며, 거부해도 다른 기능은 그대로 쓸 수 있습니다.</p>
+
+      <h2>5. 어린이</h2>
+      <p>게임은 나이를 묻지 않으며, 어린이의 개인정보를 알면서 수집하지 않습니다.</p>
+
+      <h2>6. 문의와 권리 행사</h2>
+      <p>
+        개인정보에 관한 문의, 열람·삭제 요청은 아래로 보내 주세요. 개발자가 보관하는 앱 이용자 정보가 없으므로, 기기에 저장된
+        정보는 앱을 삭제하는 것으로 모두 지울 수 있습니다.
+      </p>
+      <p>개인정보 보호책임자: 이한솔 · <a href="mailto:harry@harry-code.com">harry@harry-code.com</a></p>
+
+      <h2>7. 변경</h2>
+      <p>내용이 바뀌면 이 페이지에 새 시행일과 함께 올립니다.</p>
+
+      <hr />
+      <div id="en" lang="en">
+        <h1>Gem Guild Privacy Policy</h1>
+        <p class="meta">Effective December 25, 2026</p>
+        <p>
+          Gem Guild is a free board game made by 이한솔 (“the developer”). It has no accounts, ads or purchases, and the developer
+          runs no server. The developer does not collect or keep personal data from app users.
+        </p>
+        <h2>Stored only on your device</h2>
+        <p>The in-game name you type, your settings, the game in progress and online room details. Uninstalling the app or clearing its data removes them.</p>
+        <h2>Online play</h2>
+        <p>
+          Online matches connect players’ devices directly (WebRTC). Only when you use online play: other players in your room receive
+          your in-game name, moves and emotes, and may receive your IP address; the PeerJS connection service (peerjs.com) receives the
+          room code and your IP address, and relays encrypted game data when a direct connection is not possible; a Google STUN server
+          receives your IP address. These services may be located abroad and follow their operators’ policies. The developer does not receive or store this data.
+        </p>
+        <h2>Visit statistics (web version only)</h2>
+        <p>
+          The browser version uses GoatCounter and Cloudflare Web Analytics, without cookies, to count visits and games started or
+          finished. They process visit time, country, browser and device type, screen size and referrer. The Android and iOS apps contain no analytics.
+        </p>
+        <h2>Children</h2>
+        <p>The game does not ask for age and does not knowingly collect personal data from children.</p>
+        <h2>Contact</h2>
+        <p>Questions and data requests: <a href="mailto:harry@harry-code.com">harry@harry-code.com</a>. Changes to this policy will be posted on this page.</p>
+      </div>
+    </main>
+  </body>
+</html>
