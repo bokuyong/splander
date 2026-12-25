@@ -1,6 +1,7 @@
 # 젬 길드 (Gem Guild)
 
-Named 젬 길드 (Gem Guild). A private, non-commercial mobile web game (PWA) for two people to play together.
+Named 젬 길드 (Gem Guild). A free, non-commercial game: a web app (PWA) plus Android / iOS wrappers for the stores
+(texts and answers in store/listing.md; keep public/privacy.html true when data handling changes).
 Its rules are identical to the well-known gem-trading board game, and its look
 follows that game's spirit (Renaissance gem merchants: gems, development cards,
 nobles, prestige), but every text, name and drawing is original. Never write the
