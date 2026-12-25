@@ -6,10 +6,9 @@
 >
 > 등록 문구, 설문 답, 이미지 목록은 [store/listing.md](../store/listing.md)에 있습니다.
 
-> **솔직한 안내.** 이 저장소의 `ios/` 폴더는 Windows PC에서 `npx cap add ios`로 만들었고,
-> 설정(표시 이름, 번들 ID, 세로 고정, 아이콘, 시작 화면)까지만 해 두었습니다. **iOS 앱은 Mac의
-> Xcode에서만 빌드·서명·업로드할 수 있어서, 여기서는 빌드가 되는지 확인하지 못했습니다.**
-> 아래 순서대로 Mac에서 처음 열 때 작은 수정이 필요할 수 있어요.
+> **빌드 확인.** `.github/workflows/ios-check.yml`이 GitHub의 Mac에서 서명 없는 릴리스 빌드와 시뮬레이터 실행을
+> 확인합니다(2026-12-25 통과). 서명과 업로드는 Mac의 Xcode에서 직접 해야 하고, 실제 iPhone에서의 진동과 온라인
+> 대전은 아직 확인하지 못했습니다.
 
 웹 앱(GitHub Pages)은 그대로 두고, 같은 `npm run build` 결과물(`dist/`)을
 [Capacitor](https://capacitorjs.com)로 감싼 네이티브 앱입니다. iOS 프로젝트는 CocoaPods 대신
